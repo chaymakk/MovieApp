@@ -1,0 +1,24 @@
+@if (movie){
+    <div class="movie-container">
+        <div>
+            <img [src]="`https://image.tmdb.org/t/p/w500/${movie.poster_path}`" alt="">
+        </div>
+        <div class="details">
+       
+             <h1>{{movie.original_title}}</h1>
+            <button (click)="addToWishList(movie!)"
+            [disabled]="buttonDisabled">Add to my wishlist</button>
+
+            <p>
+                 <label for="">Original Language : </label>
+                 {{movie.original_language}}<br/>
+
+                <label for="">Release Date : </label>
+                {{movie.release_date|date:'longDate'}}<br/>
+
+                <label for="">Overview: </label>
+                {{movie.overview}}<br/>
+            </p>
+        </div>
+    </div>
+}

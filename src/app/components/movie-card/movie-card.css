@@ -1,0 +1,32 @@
+label{
+    display: inline-block;
+    width: 220px;
+    color: black
+}
+
+.details{
+    padding: 20px;
+    font-size: x-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img{
+    width: 300px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.movie-container{
+    display: flex;
+    margin: auto auto;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    background-color: #fec606;
+}
+
+button:disabled{
+    background-color: gray;
+    color: darkgrey;
+    cursor: not-allowed;
+}
