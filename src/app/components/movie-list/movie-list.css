@@ -3,31 +3,34 @@
     justify-content: center;
     flex-wrap: wrap;
     padding: 20px 0px;
-    background-color: black
+    background-color: rgb(255, 255, 255)
 }
 
 .movie-card{
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 10px 10px;
+    margin: 20px 20px;
     height: fit-content;
     width: fit-content;
-    /* padding: 20px; */
-    background-color: #FEC606;
+    background-color: #ffdf9a;
     cursor: pointer;
+    border-radius: 15px;
 }
 
 .movie-card:hover{
-    box-shadow: 0 0 20px 10px rgba(233, 237, 237, 0.8), /* Halo turquoise */
-              0 0 50px 25px rgba(233, 237, 237, 0.6); /* Halo bleu profond */
+    box-shadow: 0 0 20px 10px rgba(217, 224, 224, 0.8), 
+              0 0 50px 25px rgba(217, 224, 224, 0.8); 
 }
 
 img{
     width: 300px;
     height: 400px;
     object-fit: cover;
-    /* object-fit: contain; */
+    border-radius: 15px;
+    border-bottom-left-radius: 0px;
+     border-bottom-right-radius: 0px;
+   
 }
 .movie-details {
     text-align: center;
@@ -36,8 +39,8 @@ img{
 }
 
 h2{
-    color: black;
-    white-space: nowrap;       /* Empêche les sauts de ligne */
-    overflow: hidden;          /* Cache le texte qui déborde */
+    color: rgb(0, 0, 0);
+    white-space: nowrap;       
+    overflow: hidden;          
     text-overflow: ellipsis;
 }

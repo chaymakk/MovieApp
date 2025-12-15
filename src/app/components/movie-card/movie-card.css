@@ -1,8 +1,14 @@
 label{
     display: inline-block;
     width: 220px;
-    color: black
+    color: black;
+    font-weight: bold;
+    margin-top: 6px;
 }
+p{
+    text-align: justify;
+}
+
 
 .details{
     padding: 20px;
@@ -11,22 +17,34 @@ label{
 }
 
 img{
-    width: 300px;
+    width: 310px;
     padding: 20px;
     border-radius: 10px;
 }
 
 .movie-container{
     display: flex;
-    margin: auto auto;
+    margin-top: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 40px;
     justify-content: space-between;
     flex-wrap: nowrap;
     flex-direction: row;
-    background-color: #fec606;
+    background-color: #ffdf9a;
+
 }
 
+button{
+    font-size: 18px;
+    margin-top: 0px;
+    
+}
+h1{
+    margin-bottom: 10px;
+}
 button:disabled{
-    background-color: gray;
-    color: darkgrey;
+    background-color: rgb(187, 187, 187);
+    color: rgb(0, 0, 0);
     cursor: not-allowed;
 }

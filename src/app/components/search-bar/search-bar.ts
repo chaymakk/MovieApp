@@ -16,6 +16,8 @@ export class SearchBar {
   movieService = inject(MovieService)
 
   selectMovie(title:string){
-    this.movieService.selectedMovie=title
+
+    this.movieService.setSearchTerm(title);
+
   }
 }

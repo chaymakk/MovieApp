@@ -7,18 +7,19 @@
        
              <h1>{{movie.original_title}}</h1>
             <button (click)="addToWishList(movie!)"
-            [disabled]="buttonDisabled">Add to my wishlist</button>
+            [disabled]="buttonDisabled">Add to my Wishlist</button>
 
-            <p>
-                 <label for="">Original Language : </label>
+            <p >
+                 <label for="">Original Language: </label>
                  {{movie.original_language}}<br/>
 
-                <label for="">Release Date : </label>
-                {{movie.release_date|date:'longDate'}}<br/>
+                <label for="">Release Date: </label>
+                {{movie.release_date|date:'longDate'}}<br/> 
 
-                <label for="">Overview: </label>
-                {{movie.overview}}<br/>
+                <label for="">Overview: </label> <br>
+                {{movie.overview}}
             </p>
+            
         </div>
     </div>
 }

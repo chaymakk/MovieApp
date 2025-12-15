@@ -1,6 +1,7 @@
+<app-search-bar></app-search-bar>
 
     <div class="movieList">
-    @for (movie of wishlist; track movie.id) {
+    @for (movie of wishlistDisplayed; track movie.id) {
         <div class="movie-card" (click)="navigateTo(movie.id)">
 
             <img [src]="`https://image.tmdb.org/t/p/w500/${movie.poster_path}`" alt="">
